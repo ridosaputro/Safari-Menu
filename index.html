@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#2C1810" />
+  <title>Safari Garage — Est. Coffee &amp; Bakehouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600&family=Oleo+Script&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,300;1,400&family=Playball&family=Playfair+Display:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <div class="viewport-shell">
+    <!-- Quick Preview Navigation on Desktop -->
+    <div class="preview-dock" aria-label="Quick Screen Preview">
+      <span class="preview-dock-label">Preview</span>
+      <button type="button" data-nav="splash" onclick="jumpScreen('splash')">Splash</button>
+      <button type="button" data-nav="signup" onclick="jumpScreen('signup')">Table</button>
+      <button type="button" data-nav="home" onclick="jumpScreen('home')">Menu</button>
+      <button type="button" data-nav="checkout" onclick="jumpScreen('checkout')">Checkout</button>
+    </div>
+
+    <div id="app" class="phone-frame" role="application" aria-label="Safari Garage Ordering App"></div>
+    <div id="toast" class="toast-live" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
